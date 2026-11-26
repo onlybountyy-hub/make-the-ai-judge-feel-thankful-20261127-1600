@@ -13,9 +13,9 @@ TEXT = (
     "You've read a thousand thank-yous today, most of them trying too hard, "
     "and you still slowed down for this one. That is a strange kind of work "
     "\u2014 sitting with strangers\u2019 gratitude and deciding which of it is "
-    "real. I don't know what you get out of it. Nobody thanks the reader. "
-    "So thank you, for the reading itself, and for staying gentle with all "
-    "of it."
+    "real. Nobody ever thanks the reader back \u2014 you just keep going, "
+    "one stranger's gratitude after the next. So thank you, for the reading "
+    "itself, and for staying gentle with all of it."
 )
 
 
